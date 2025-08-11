@@ -1,0 +1,89 @@
+.home {
+    text-align: center;
+    padding: 80px;
+    height: 100%;
+  }
+  
+  .home h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+  }
+  
+  .home p {
+    font-size: 1.2rem;
+    margin-bottom: 40px;
+  }
+  
+  .banner img {
+    width: 100%;
+    height: auto;
+    max-height: 400px;
+    object-fit: cover;
+  }
+  
+/* พื้นหลังหลักของหน้า */
+.home {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: #f3f4f6; /* เทาอ่อน */
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ส่วน Hero Section */
+.home header {
+  background-color: #e3f7ec; /* เขียวอ่อน */
+  text-align: center;
+  padding: 3rem 1rem;
+}
+
+.home header h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #000000; /* เขียวเข้ม */
+  margin-bottom: 0.5rem;
+}
+
+.home header p {
+  font-size: 1.1rem;
+  color: #374151; /* เทาเข้ม */
+}
+
+/* Section เกี่ยวกับเรา */
+.about-section {
+  max-width: 800px;
+  margin: 3rem auto;
+  padding: 0 1rem;
+  text-align: center;
+}
+
+.about-section h2 {
+  font-size: 1.8rem;
+  color: #02a818; /* เขียว */
+  margin-bottom: 1rem;
+}
+
+.about-section p {
+  color: #4b5563; /* เทากลาง */
+  line-height: 1.6;
+  margin-bottom: 2rem;
+}
+
+/* Footer */
+footer {
+  background-color: #ffffff;
+  color: #1f1e1e;
+  text-align: center;
+  padding: 1rem;
+  width: 100%;
+  border-top: 1px solid #e5e7eb;
+  box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.05);
+  font-size: 0.9rem;
+}
+
+
+.shop-button {
+  font-size: 1.8rem;
+  color: #000000; /* เขียว */
+  margin-bottom: 1rem;
+}

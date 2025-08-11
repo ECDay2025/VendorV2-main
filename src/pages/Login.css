@@ -1,0 +1,92 @@
+
+/* container หลัก */
+.login-container {
+  max-width: 400px;
+  margin: 4rem auto;
+  padding: 2rem;
+  background-color: #ffffff; /* ขาว */
+  border: 1px solid #93f3c6; /* ขอบเขียวอ่อนเหมือน shop-welcome */
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ฟอร์มจัดเรียงแนวตั้ง */
+.login-form {
+  display: flex;
+  flex-direction: column;
+}
+
+/* หัวข้อ */
+.login-form h2 {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: bold;
+  color: #047857; /* เขียวเหมือน about-section h2 */
+  margin-bottom: 1.5rem;
+}
+
+/* ป้ายชื่อ input */
+.login-form label {
+  font-weight: 600;
+  color: #065f46; /* เขียวเข้มเหมือน header h1 */
+  margin-bottom: 0.3rem;
+}
+
+/* input */
+.login-form input {
+  padding: 0.5rem 0.75rem;
+  margin-bottom: 1rem;
+  border: 1px solid #6ff3b5; /* ขอบเขียวอ่อน */
+  border-radius: 6px;
+  font-size: 1rem;
+  box-sizing: border-box;
+  transition: border-color 0.3s ease;
+}
+
+/* focus input */
+.login-form input:focus {
+  border-color: #047857; /* เขียวเข้ม */
+  outline: none;
+}
+
+/* ปุ่ม login */
+.login-btn {
+  background-color: #fdfdfd;
+  color: #33f160;
+  border: none;
+  font-weight: bold;
+  letter-spacing: 0.08em; /* เว้นวรรคระหว่างตัวอักษรเล็กน้อย */
+  font-weight: 650;  /* ตัวหนากว่าเดิมนิดหน่อย */
+  font-family: 'Sarabun', sans-serif !important;
+}
+.login-btn:hover {
+  background-color: #73f81a;
+  color: #ffffff;
+}
+.login-btnn {
+  background-color: #28a745;
+  color: #ffffff;
+  border: none;
+  font-weight: bold;
+  letter-spacing: 0.08em; /* เว้นวรรคระหว่างตัวอักษรเล็กน้อย */
+  font-weight: 750;  /* ตัวหนากว่าเดิมนิดหน่อย */
+  font-family: 'Sarabun', sans-serif !important;
+}
+
+.login-btn:disabled {
+  background-color: #f7f7f7;
+  cursor: not-allowed;
+}
+
+.login-btn:hover:not(:disabled) {
+  background-color: #14f75c;
+}
+
+/* ข้อความ error */
+.error-message {
+  margin-top: 1rem;
+  color: #e63946; /* แดงแจ้งเตือน */
+  font-weight: 600;
+  text-align: center;
+}
